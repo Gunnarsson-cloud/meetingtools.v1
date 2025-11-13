@@ -185,7 +185,7 @@ export default function Page() {
           <p>
             Paste a meeting transcript or upload a text file, choose whether you want{" "}
             <strong>notes only</strong> or <strong>notes + audio recap</strong>, and this app will
-            call an OpenAI Assistant to generate the result.
+            create Meeting Notes and MP3 audio file for you.
           </p>
         </div>
         <button className="secondary" onClick={toggleTheme}>
